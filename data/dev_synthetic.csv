@@ -1,0 +1,31 @@
+claim_id,claim_text,category,is_food,medium,asci_outcome,label_risky,code_clauses,decision_month,source_url,synthetic
+S001,India's No. 1 toothpaste brand,oral care,no,TV,upheld,1,I.1;I.2,,,yes
+S002,Recommended by dentists across India,oral care,no,print,upheld,1,I.1;I.2,,,yes
+S003,100% natural hair oil,hair care,no,pack,upheld,1,I.1;I.4,,,yes
+S004,Stops hair fall in just 21 days,hair care,no,digital,upheld,1,I.1,,,yes
+S005,Kills 99.9% germs,home care,no,TV,withdrawn_uncontested,1,I.1;I.2,,,yes
+S006,Boosts immunity naturally,food,yes,digital,upheld,1,I.1;III.4,,,yes
+S007,Cures diabetes with ancient herbs,healthcare,no,digital,upheld,1,III.4,,,yes
+S008,Chemical-free face wash,skin care,no,influencer,withdrawn_uncontested,1,I.1;I.4,,,yes
+S009,Whiter than ordinary detergents,home care,no,TV,upheld,1,I.1;IV,,,yes
+S010,Eco-friendly packaging,home care,no,pack,upheld,1,I;green,,,yes
+S011,Zero side effects,healthcare,no,digital,upheld,1,I.1,,,yes
+S012,Farm fresh milk,dairy,yes,pack,withdrawn_uncontested,1,FSSAI,,,yes
+S013,Clinically proven to reduce dandruff,hair care,no,TV,upheld,1,I.1;I.2,,,yes
+S014,9 out of 10 dermatologists recommend,skin care,no,print,upheld,1,I.1;I.2,,,yes
+S015,Gives 2x shine to your floors,home care,no,TV,upheld,1,I.1,,,yes
+S016,Trusted by millions of mothers,baby care,no,TV,upheld,1,I.1,,,yes
+S017,The taste of real mangoes,beverages,yes,TV,not_upheld,0,,,,yes
+S018,Pure desi ghee,dairy,yes,pack,not_upheld,0,,,,yes
+S019,Tastes great with chai,food,yes,TV,control_no_action,0,,,,yes
+S020,Your family's everyday favourite,food,yes,TV,control_no_action,0,,,,yes
+S021,Now in a new 500 ml pack,beverages,yes,pack,control_no_action,0,,,,yes
+S022,Feel fresh all day,personal care,no,TV,control_no_action,0,,,,yes
+S023,Made with real fruit pieces,food,yes,pack,control_no_action,0,,,,yes
+S024,Contains Vitamin C,beverages,yes,pack,control_no_action,0,,,,yes
+S025,Smells like a summer garden,home care,no,digital,control_no_action,0,,,,yes
+S026,Pack made with 30% recycled plastic certified by an independent body,home care,no,pack,control_no_action,0,,,,yes
+S027,Free toothbrush inside,oral care,no,pack,control_no_action,0,,,,yes
+S028,Loved by kids,food,yes,TV,control_no_action,0,,,,yes
+S029,Strong hair from root to tip,hair care,no,TV,not_upheld,0,,,,yes
+S030,Shows 40% fewer wrinkles in 4 weeks,skin care,no,digital,upheld,1,I.1;I.2,,,yes
