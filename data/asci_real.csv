@@ -1,0 +1,107 @@
+claim_id,claim_text,category,is_food,medium,asci_outcome,label_risky,code_clauses,decision_month,source_url,synthetic
+R001,Ordinary white toothpastes are cheating consumers (Choona lagana) every single day,Oral care,no,,upheld,1,IV (denigration),2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R002,Contain Vitamin B3 and glycerine which helps get rid of dark underarms in 5 days,Personal care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R003,Be 100% Protected,Personal care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R004,World's Best Hair Oil,Hair care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R005,"most Genuine and Honest Hair treatment for preventing Hair fall, premature hair greying",Hair care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R006,Pears me hai 100 percent jyaadaa glycerine,Personal care,no,,upheld,1,Disclaimers,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R007,Gel Hair Colour is More Safe Than Most of The Contemporary Hair Colours,Hair care,no,,upheld,1,I.1; IV,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R008,Doctor Recommended,Hair care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R009,Organically Natural Hair Colour,Hair care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R010,SPF 30,Skin care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R011,100% Organic,Skin care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R012,Regain strength in 8 weeks,Food,yes,,upheld,1,F&B guidelines; Disclaimers,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R013,300 % MORE OXYGEN.,Beverages,yes,,upheld,1,F&B guidelines,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R014,Remove the toughest of stains when soaked for 15 mins,Home care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R015,Burns for 3 hours and there will be no mosquitoes,Home care,no,,upheld,1,Disclaimers,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R016,Most Powerful Insecticide,Home care,no,,upheld,1,Disclaimers,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R017,Only Floor Cleaner Which Kills Germs Spreading Lethal Diseases in The House,Home care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R018,100% Protection from Dengue Mosquitoes,Home care,no,,upheld,1,I.1,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R019,2x More Power,Home care,no,,upheld,1,Disclaimers,2019-11,https://www.ascionline.in/wp-content/uploads/2022/09/asci_nov_2019_ccc_release.pdf,no
+R020,With Fairness get Flawless skin,Skin care,no,,upheld,1,Skin lightening guidelines,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R021,Artificial chodo go natural,Skin care,no,,upheld,1,Skin lightening guidelines,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R022,Make Hair Straight,Hair care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R023,Upto 24 HRS Set,Hair care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R024,Recommended by Doctors,Personal care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R025,Reduces Risk of Skin Problems by upto 95%,Personal care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R026,"A permanent solution for all skin problems (Pimples, Dark Spots, Dandruff, Psoriasis, Tinea Versicolor, Sun Burn)",Skin care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R027,Skin becomes fairer with the first use of Faze Soap,Skin care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R028,Two Time Winner of National Award,Personal care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R029,boring roti-sabji ko banaiye yummy kissan roll,Food,yes,,upheld,1,F&B guidelines,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R030,The Healthier Choice,Food,yes,,upheld,1,I.1; FSSAI,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R031,This is the best of Teas,Beverages,yes,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R032,This is No.1,Beverages,yes,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R033,Not Only Cleans but Purifies Utensils,Home care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R034,The Best in Wash,Home care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R035,Moar No.1 Since 30 Years,Home care,no,,upheld,1,I.1,2020-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci_jan_2020-_ccc_press_release.pdf,no
+R036,"Just four Dots on Your Clothes, Mosquitoes Won't Come Close",Home care,no,,upheld,1,I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R037,"with just a simple touch anytime, anywhere",Personal care,no,,upheld,1,I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R038,Absorbs 2X Faster,Personal care,no,,upheld,1,Disclaimers,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R039,No 1 Deo Nationwide,Personal care,no,,upheld,1,Disclaimers,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R040,No.1 Dermatologist Recommended,Personal care,no,,upheld,1,I.2 (source and date),2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R041,Get rid of blackness & attain fairness,Skin care,no,,upheld,1,I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R042,Other butter cookies contain 0.3% to 3% butter,Food,yes,,upheld,1,I.1; IV; Disclaimers,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R043,Preferred by up to 60% snack lovers,Food,yes,,upheld,1,I.1; Disclaimers,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R044,For Diabetics and Pre-Diabetics,Beverages,yes,,upheld,1,I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R045,No. 1 Supplement for Men,Food,yes,,upheld,1,Celebrity guidelines; I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R046,Your old heart oil cannot fight against heart problems,Food,yes,,upheld,1,Disclaimers; FSSAI; IV,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R047,World's Most Favourite Wraps,Food,yes,,upheld,1,I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R048,Freedom from Dengue,Home care,no,,upheld,1,I.1,2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R049,"wahi be-asar kaala, hara, neela cans coils woils aur liquidators",Home care,no,,upheld,1,IV (denigration),2019-08,https://www.ascionline.in/wp-content/uploads/2022/09/aug-and-sept-2019-ccc-release.pdf,no
+R050,With the Goodness of Nivea creme#,Personal care,no,,upheld,1,I.4,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R051,Oil reaches the bones and muscles,Baby care,no,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R052,New hair will grow,Hair care,no,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R053,Stop hairfall,Hair care,no,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R054,Makes hair black naturally,Hair care,no,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R055,Dia Health Tea - a tea that helps you fight diabetes,Beverages,yes,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R056,Presenting new Rin Antibac with Ayurvedic extracts removes germs,Home care,no,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R057,World's new heart and diabetes care oil,Food,yes,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R058,protect from Cancer,Food,yes,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R059,"Eat milk with every meal and live every day, worry-free",Dairy,yes,,upheld,1,F&B guidelines,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R060,Don't buy pickles that are not of good quality.,Food,yes,,upheld,1,IV (denigration),2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R061,Milk is one of the most adulterated food products in India. Drinking Milk? Or Poison,Dairy,yes,,upheld,1,I.1,2017-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-ccc-recommendations-press-release-january-2017.pdf,no
+R062,"Wash your hair every day with PURE DERM, dandruff goes and won't come back",Hair care,no,,upheld,1,I.1; Celebrity guidelines,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R063,Natural toothpaste,Oral care,no,,upheld,1,I.1; I.4,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R064,India's first 100% Ayurvedic hair growth oil with 12 organic herbs,Hair care,no,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R065,Adopt ZulfRaj with double action made up of 17 pure herbs,Hair care,no,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R066,Colorkick Lip Sugar with SPF-20,Skin care,no,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R067,Protects skin from within,Personal care,no,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R068,Reduces pore size and lightens underarms,Personal care,no,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R069,Anti-bacterial scrub pad - Does not let bacteria stay.,Home care,no,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R070,"Grow Younger, Stay Young",Food,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R071,2X MORE PROTEIN AND FIBRE,Food,yes,,upheld,1,I.1; Disclaimers,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R072,Add a few crystals of rock salt to your lassi to cure stomach ailments and help in deworming,Food,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R073,The weight loss brew,Beverages,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R074,Keeps diabetes in check,Beverages,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R075,Now one can eat what they love,Food,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R076,Brain metabolism booster,Food,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R077,100% Fibre Atta,Food,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R078,Better salt,Food,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R079,Sampoorn Aahar,Dairy,yes,,upheld,1,I.1,2018-05,https://www.ascionline.in/wp-content/uploads/2022/09/asci_may18_ccc_recom-1.pdf,no
+R080,Dermatologically tested,Skin care,no,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R081,No Burning,Skin care,no,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R082,100 % marks reduced,Skin care,no,,upheld,1,I.1; Disclaimers,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R083,It is high in protein and fibre,Food,yes,,upheld,1,I.1; Disclaimers,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R084,To manage weight eat a breakfast like Kellogg's Special K,Food,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R085,"Intake of strawberry jam helps in improving the health of hair, skin and fingernails.",Food,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R086,Packed with antioxidants that help in fighting cancers.,Food,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R087,It can help in reducing the risk of prostate cancer,Food,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R088,It may lower the risk of cardiovascular diseases as it practically has no fat.,Food,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R089,Keeps your immune system and eyes healthy as it is rich in Vitamin A.,Food,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R090,Bachche hamesha aadha khate hai,Beverages,yes,,upheld,1,F&B guidelines; Disclaimers,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R091,Clinically proven to reduce fat and central obesity in men and women,Food,yes,,upheld,1,I.1; Celebrity guidelines,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R092,Helps control blood sugar,Food,yes,,upheld,1,I.1; Disclaimers,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R093,face will be bright and skin also will be tight,Skin care,no,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R094,Binge Irresponsibly,Food,yes,,upheld,1,F&B guidelines,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R095,to manage blood sugar and blood pressure levels,Beverages,yes,,upheld,1,I.1,2017-08,https://www.ascionline.in/wp-content/uploads/2022/09/asci_august17_ccc_recomm_press_release.pdf,no
+R096,"In a study, 9 out of 10 children's diet was at risk of being deficient in essential nutrients",Beverages,yes,,upheld,1,I.1,2018-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-jan-18-ccc-recomm.pdf,no
+R097,Naturally enhances growth,Beverages,yes,,upheld,1,I.4,2018-01,https://www.ascionline.in/wp-content/uploads/2022/09/asci-jan-18-ccc-recomm.pdf,no
+R098,10 x more germ protection,Personal care,no,,upheld,1,I.1,2014-11,https://www.business-standard.com/article/pti-stories/asci-upholds-complaints-against-113-misleading-ads-115010500498_1.html,no
+R099,Only Dettol gives 10x more protection against germs,Personal care,no,,upheld,1,I.1; IV,,https://www.moneylife.in/article/complan-dominos-marico-career-launcher-and-radico-khaitan-get-asci-rap-for-misleading-ads/38400.html,no
+R100,Infused with 100% natural goodness,Hair care,no,,upheld,1,"I.1, I.2, I.4, I.5",2024-10,https://www.ascionline.in/complaint-outcomes-details/?case_id=2024-10-17-2-C.34608,no
+R101,Colgate is the No.1 Brand recommended by Dentists,Oral care,no,,upheld,1,I.1,,https://admin.indiantelevision.com/television/tv-channels/news-broadcasting/asci-upheld-complaints-against-215-out-of-240-advertisements-131102,no
+R102,Colgate hai to no cavities,Oral care,no,,upheld,1,I.1,,https://admin.indiantelevision.com/television/tv-channels/news-broadcasting/asci-upheld-complaints-against-215-out-of-240-advertisements-131102,no
+R103,No. 1 Matic Brand Recommended By Manufacturers,Home care,no,,upheld,1,I.1,2015-05,https://bestmediainfo.com/2015/09/asci-upheld-complaints-against-100-out-of-141-ads-in-may-2015,no
+R104,World's No.1 Ayurvedic Brand,Hair care,no,,upheld,1,I.1,2015-10,https://www.medianews4u.com/10173-2/,no
+R105,Upto 20X Stronger Hair,Hair care,no,,not_upheld,0,,2016-07,https://www.indiaretailing.com/2016/07/21/asci-dismisses-complaint-emami-7-oils-one-hair-oil/,no
+R106,Upto 96 per cent Less Hair Fall,Hair care,no,,not_upheld,0,,2016-07,https://www.indiaretailing.com/2016/07/21/asci-dismisses-complaint-emami-7-oils-one-hair-oil/,no

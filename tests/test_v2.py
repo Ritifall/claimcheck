@@ -108,3 +108,15 @@ def test_live_claim_health(con):
 def test_competitor_watch(con):
     risky = [c for c in R.competitor_claims(con) if c["risk"] != "low"]
     assert any("forever" in c["text"] for c in risky)
+
+
+def test_real_asci_recall_does_not_regress():
+    """Guard the measured result: on real ASCI decisions from 2019 on (never used to tune rules),
+    ClaimCheck caught 41 of 50. A rule change that lowers this should fail loudly."""
+    from precedents import load
+    from real_eval import score, split
+    root = os.path.dirname(os.path.dirname(__file__))
+    rows = load(os.path.join(root, "data", "asci_real.csv"))
+    test = score([r for r in rows if split(r) == "test"])
+    assert test["risky_claims"] == 50
+    assert test["recall"] >= 0.82

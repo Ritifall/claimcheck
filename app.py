@@ -20,7 +20,9 @@ from outputs import audit_pack, expert_case, influencer_kit
 from precedents import PrecedentIndex, load
 
 DB = os.environ.get("CLAIMCHECK_DB")  # None = a private demo register per visitor
-DATA = "data/asci_labelled.csv" if os.path.exists("data/asci_labelled.csv") else "data/dev_synthetic.csv"
+REAL = "data/asci_real.csv"            # real ASCI decisions, each with a source link
+SYNTH = "data/dev_synthetic.csv"       # synthetic claims used only to test the pipeline
+DATA = REAL if os.path.exists(REAL) else SYNTH
 CATEGORIES = ["Oral care", "Personal care", "Hair care", "Skin care", "Home care", "Food", "Beverages", "Dairy", "Baby care"]
 FOOD = {"Food", "Beverages", "Dairy"}
 BADGE = {"high": "🔴 High", "medium": "🟠 Medium", "low": "🟢 Low"}
@@ -124,7 +126,9 @@ elif page == "Claim library":
             st.code(c["safer_rewrite"], language=None)
         for p in index.search(c["text"], k=3):
             tag = " · synthetic test data" if p.get("synthetic") == "yes" else ""
-            st.markdown(f"- Similar decision: “{p['claim_text']}” → **{p['asci_outcome']}**{tag}")
+            src = f" · [source]({p['source_url']})" if p.get("source_url") else ""
+            when = f" · {p['decision_month']}" if p.get("decision_month") else ""
+            st.markdown(f"- Similar ASCI decision: “{md(p['claim_text'])}” → **{p['asci_outcome'].replace('_', ' ')}**{when}{src}{tag}")
         st.divider()
         options = {"brand": ["in_review", "retired"], "legal": ["approved", "rejected", "in_review", "retired"]}[role]
         new = st.selectbox("Change status", options)
@@ -255,16 +259,28 @@ elif page == "Competitor watch":
 
 # ---------------- Accuracy ----------------
 elif page == "Accuracy":
-    st.header("How often does ClaimCheck agree with ASCI?")
-    from eval import run
-    rep = run(DATA, use_llm=False)
-    if "dev_synthetic" in DATA:
-        st.warning("These numbers use 30 synthetic test claims written to test the pipeline — not real ASCI decisions. "
-                   "Add data/asci_labelled.csv to publish real accuracy.")
-    a, b, c, d = st.columns(4)
-    a.metric("Agrees with ASCI", f"{rep['agreement_with_asci']:.0%}")
-    b.metric("Risky claims caught", f"{rep['recall_risky']:.0%}", help="Target 85%")
-    c.metric("Flags that were real", f"{rep['precision_risky']:.0%}", help="Target 70%")
-    d.metric("Cohen's kappa", rep["cohens_kappa"])
-    st.subheader("Where it disagreed")
-    st.dataframe(pd.DataFrame(rep["disagreements"]), hide_index=True, use_container_width=True)
+    st.header("How often does ClaimCheck catch what ASCI acted on?")
+    if not os.path.exists(REAL):
+        st.warning("No real ASCI data found (data/asci_real.csv).")
+        st.stop()
+    from real_eval import score, split
+    rows = load(REAL)
+    test = score([r for r in rows if split(r) == "test"])
+    allr = score(rows)
+    st.write(f"Tested on {len(rows)} real FMCG claims from ASCI's published decisions (2014–2024). "
+             "The rules were improved using only decisions up to 2018; the score below is on decisions from 2019 on, "
+             "which the rules never saw.")
+    a, b, c = st.columns(3)
+    a.metric("Risky claims caught (2019+, unseen)", f"{test['recall']:.0%}", help="Target 85%")
+    b.metric("Caught", f"{test['caught']} of {test['risky_claims']}")
+    c.metric("Before the rule update (same set)", "30%")
+    st.info("Precision (how many flags were justified) is not measured yet: ASCI publishes few cleared claims. "
+            f"Of the {allr['cleared_claims']} cleared claims found, ClaimCheck flagged {allr['false_alarms_on_cleared']} — "
+            "it leans towards flagging, by design, so legal reviews more rather than misses more.")
+    st.subheader("Caught, by category (all decisions)")
+    st.dataframe(pd.DataFrame([{"Category": k, "Caught": v} for k, v in allr["recall_by_category"].items()]),
+                 hide_index=True)
+    st.subheader("What it still misses (2019+)")
+    st.dataframe(pd.DataFrame({"Claim ASCI acted on": test["missed"]}), hide_index=True, use_container_width=True)
+    st.caption("Sources: ASCI monthly CCC reports and complaint outcomes, plus news coverage of ASCI decisions; "
+               "every row in data/asci_real.csv carries its source link.")

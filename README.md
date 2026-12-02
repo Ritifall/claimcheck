@@ -45,11 +45,11 @@ checking it after approval.**
 
 ## AI/ML and tools
 
-- **NLP rule engine:** pattern-based classification of 9 claim types ASCI often acts on
+- **NLP rule engine:** pattern-based classification of 15 claim types ASCI often acts on
 - **Retrieval:** TF-IDF similarity search for the most similar past ASCI decisions
 - **LLM layer:** Claude API (Anthropic) reviews claims using the retrieved precedents; falls back to rules if unavailable
 - **Text similarity:** drift detection between new copy and approved claims
-- **Evaluation:** recall, precision and Cohen's kappa against labelled ASCI decisions, time-based split
+- **Evaluation:** recall on 106 real ASCI decisions with a time-based split (tune on pre-2019, test on 2019+)
 - **Stack:** Python, pandas, SQLite, Streamlit, pytest (23 tests)
 
 ## How it's measured
@@ -57,9 +57,26 @@ checking it after approval.**
 - **North star:** claim health — the share of a brand's live claims that are approved, backed by current proof, and worded as approved.
 - **Model guardrails:** recall ≥ 0.85 and precision ≥ 0.70 on real ASCI decisions.
 
-**Current status, honestly:** the 0.80 agreement figure in the app comes from 30 synthetic claims
-written to test the pipeline, not real ASCI decisions. Labelling real ASCI decisions and customer
-interviews are the next steps.
+### Results on real ASCI decisions
+
+I built a test set of **106 real FMCG claims from ASCI's published decisions (2014–2024)**, each with
+its source link (`data/asci_real.csv`). To keep the score honest, rules were improved using only the
+decisions up to 2018; the score is reported on the decisions from 2019 on, which the rules never saw.
+
+| Version | Risky claims caught, 2019+ decisions (recall) |
+|---|---|
+| Rules v2026.11 (written before seeing real data) | 30% (15 of 50) |
+| Rules v2026.12 (improved on pre-2019 decisions only) | **82% (41 of 50)** |
+
+**What this taught me:** on 30 synthetic claims I had written myself, the first rules scored 88%. On real
+decisions they scored 21%. Synthetic data had overstated performance about fourfold, because I wrote it
+in the same style as the rules.
+
+**Limits, stated plainly:**
+- Precision isn't measured yet. ASCI publishes few cleared claims; of the 2 found, both were flagged.
+  The rules lean towards flagging by design (a missed claim costs more than a legal review).
+- Still missed: denigration in Hindi/Hinglish, duration claims ("burns for 3 hours"), award claims.
+- Customer interviews are the next step.
 
 ## Run it locally
 
@@ -75,13 +92,14 @@ Optional: set `ANTHROPIC_API_KEY` to turn on the Claude review layer.
 
 | File | Role |
 |---|---|
-| `rules.py` | The 9 claim-type rules, versioned |
+| `rules.py` | The 15 claim-type rules, versioned |
 | `checker.py` | Turns a claim into a verdict (rules, then optional LLM) |
 | `precedents.py` | TF-IDF search over past ASCI decisions |
 | `register.py` | The claims register: library, evidence, approvals, alerts, re-scan |
 | `drift.py` | Drift and listing checks |
 | `outputs.py` | Creator brief, audit pack, expert case file |
-| `eval.py` | Accuracy against ASCI decisions |
+| `real_eval.py` | Recall on real ASCI decisions, dev/test split |
+| `eval.py` | Accuracy on the synthetic pipeline-test set |
 | `app.py` | The Streamlit app |
 
 Sources for the figures above: ASCI Annual Complaints Report 2025-26; tap-a-gain.com. Full list in the case study.

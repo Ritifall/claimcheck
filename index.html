@@ -21,10 +21,11 @@
   <script type="module">
     import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.1/build/stlite.js";
     const code = ["app.py", "checker.py", "demo_rules.py", "drift.py", "eval.py", "outputs.py",
-                  "precedents.py", "register.py", "rules.py", "seed_demo.py"];
+                  "precedents.py", "real_eval.py", "register.py", "rules.py", "seed_demo.py"];
     const files = {};
     for (const f of code) files[f] = { url: "./" + f };
     files["data/dev_synthetic.csv"] = { url: "./data/dev_synthetic.csv" };
+    files["data/asci_real.csv"] = { url: "./data/asci_real.csv" };
     mount({ requirements: ["pandas"], entrypoint: "app.py", files }, document.getElementById("root"));
   </script>
 </body>

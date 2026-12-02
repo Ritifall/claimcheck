@@ -10,7 +10,7 @@ the current ASCI Code Book (ascionline.in) before anyone relies on them.
 """
 import re
 
-RULESET_VERSION = "2026.11"
+RULESET_VERSION = "2026.12"
 
 RULES = [
     {
@@ -127,6 +127,79 @@ RULES = [
         "why": "'Free' cannot hide a condition; 'zero sugar' must meet FSSAI thresholds; 'no side effects' is almost never provable.",
         "evidence": "Offer terms shown clearly; nutrient analysis against FSSAI thresholds; safety data.",
         "rewrite": "Spell out the condition next to the claim, in the same language and readable size.",
+    },
+    # ---- Added in rule set 2026.12, written ONLY from pre-2019 ASCI decisions (the dev split). ----
+    {
+        "id": "health-disease",
+        "name": "Health or disease reference (diabetes, cancer, heart, weight, blood sugar…)",
+        "patterns": [r"\b(diabet\w*|blood sugar|blood pressure|cancers?|cardio\w*|heart (problems?|care|disease)|cholesterol|obesity|"
+                     r"weight loss|manage weight|immun\w*|ailments?|deworm\w*|dengue|disease\w*|cavit(y|ies)|prostate|diarrh\w*|infection\w*)\b"],
+        "risk": "high",
+        "asci": "Chapter I.1, III.4; Guidelines on Advertising of Foods & Beverages",
+        "other": "Drugs & Magic Remedies Act 1954; FSSAI rules on health claims",
+        "why": "Any link to a disease or a health outcome is a health claim. Food and cosmetics need approved, product-specific evidence, and many such claims are not allowed at all.",
+        "evidence": "Product-specific clinical evidence and the regulatory approval that permits the claim; often the claim must be removed.",
+        "rewrite": "Use a permitted nutrient-function claim, e.g. 'contains Vitamin A, which supports normal vision'.",
+    },
+    {
+        "id": "efficacy-function",
+        "name": "Product efficacy claim (reduces, removes, protects, stops, grows…)",
+        "patterns": [r"\b(reduces?|reduced|removes?|protects?|protection|prevents?|preventing|repairs?|fights?|fighting|boost(s|er)?|"
+                     r"controls?|strengthens?|heals?|lightens?|whitens?|brightens?|bright|fairer|fairness|stops?|grow(s|ing)?|"
+                     r"purifies|kills?|absorbs?|reaches|younger|tight)\b",
+                     r"\bhair ?fall\b", r"\bdandruff\b", r"\bspf[- ]?\d+\b", r"\bwon'?t come back\b",
+                     r"\bno (burning|itching|redness|cavities|dandruff|germs?|bacteria)\b", r"\b(germs?|bacteria\w*|antibac\w*)\b"],
+        "risk": "medium",
+        "asci": "Chapter I.1 (substantiation)",
+        "other": "Drugs & Cosmetics Rules for cosmetics",
+        "why": "A statement about what the product does is an objective claim. ASCI expects test data on the finished product, under normal-use conditions.",
+        "evidence": "Efficacy test on the finished product in normal use; protocol, sample, duration, lab and date.",
+        "rewrite": "State the tested result and its conditions, e.g. 'helps reduce visible dandruff with regular use*' plus the study details.",
+    },
+    {
+        "id": "quantified",
+        "name": "Number, multiplier or survey statistic (2x, 10x, 95%, 9 out of 10)",
+        "patterns": [r"\b\d+(\.\d+)?\s?(%|percent|per cent)", r"\b\d+(\.\d+)?\s?x\b", r"\b\d+ (out of|in) \d+\b", r"\bin a (study|survey)\b"],
+        "risk": "medium",
+        "asci": "Chapter I.1, I.2; Guidelines on Disclaimers",
+        "other": "",
+        "why": "A number tells consumers something was measured. ASCI asks for the study, the comparison base, and a legible source and date in the ad.",
+        "evidence": "The study or data behind the number, the comparison base (versus what), and the source and date shown in the ad.",
+        "rewrite": "Add the base and source: '2x more foam than [product] in [lab] test, [date]*'.",
+    },
+    {
+        "id": "superlative",
+        "name": "Superlative or 'better' claim (best, better, healthier, most powerful, only)",
+        "patterns": [r"\b(better|best|healthier|safest|strongest|most \w+|favourite|favorite|first)\b", r"^\s*only\b", r"\bonly \w+ (gives|which|that)\b"],
+        "risk": "medium",
+        "asci": "Chapter I.1; Chapter IV (comparisons)",
+        "other": "",
+        "why": "Superlatives and 'better' compare you with every alternative. Unless clearly puffery, ASCI expects comparative evidence.",
+        "evidence": "Comparative data against the products or category implied, with the basis stated.",
+        "rewrite": "Make it specific and sourced, or turn it into clear puffery about taste or experience.",
+    },
+    {
+        "id": "natural-word",
+        "name": "'Natural', 'herbal', 'organic' or 'ayurvedic' descriptor",
+        "patterns": [r"\b(natural|naturally|naturals?|herbal|herbs|organic|ayurvedic)\b"],
+        "risk": "medium",
+        "asci": "Chapter I.1, I.4 (misleading by implication)",
+        "other": "FSSAI conditions for 'natural'; organic certification rules",
+        "why": "These words imply the whole product is natural or organic. ASCI has upheld such claims when only some ingredients qualify.",
+        "evidence": "Ingredient and processing records, and certification where the term is regulated (organic).",
+        "rewrite": "Name what is natural: 'with natural clove oil', not 'natural toothpaste'.",
+    },
+    {
+        "id": "food-moderation-denigration",
+        "name": "Food ad that encourages over-eating, replaces meals, or disparages other food",
+        "patterns": [r"\bbinge\b", r"\beat what (you|they) love\b", r"\bevery meal\b", r"\b(complete|sampoorn)\s+(meal|aahar|food|nutrition)\b",
+                     r"\bdon'?t buy\b", r"\bpoison\b", r"\badulterat\w*", r"\bhigh in (protein|fibre|fiber)\b", r"\brich (in|source of)\b"],
+        "risk": "medium",
+        "asci": "Guidelines on Advertising of Foods & Beverages; Chapter IV",
+        "other": "FSSAI nutrient-content claim conditions",
+        "why": "ASCI's food guidelines bar ads that encourage excess, imply meal replacement, or disparage other foods; nutrient-content words must meet FSSAI thresholds.",
+        "evidence": "Nutrient analysis per serving against FSSAI thresholds; for comparisons, data on the products disparaged.",
+        "rewrite": "Describe the product positively without excess or knocking other food; state nutrients per serving.",
     },
 ]
 
