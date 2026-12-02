@@ -10,6 +10,8 @@ whether its evidence is still valid, and whether anyone has reworded it.
 > Portfolio project. A pre-screening aid, not legal advice or ASCI pre-clearance.
 > The demo brand ("Brightora" toothpaste) and all its claims and reports are fictional.
 
+**Watch the 90-second walkthrough:** [docs/claimcheck-demo.mp4](docs/claimcheck-demo.mp4)
+
 ![Alerts page](docs/alerts.png)
 
 ## The problem
