@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimCheck — live demo</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.1/build/stlite.css">
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; }
+    #loading { padding: 48px 24px; max-width: 640px; margin: 0 auto; color: #333; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <div id="loading">
+      <h1 style="font-size: 24px;">ClaimCheck is loading…</h1>
+      <p>The demo runs entirely in your browser, so the first load takes 20–40 seconds. Nothing you type leaves your computer.</p>
+      <p>Code and case study: <a href="https://github.com/Ritifall/claimcheck">github.com/Ritifall/claimcheck</a></p>
+    </div>
+  </div>
+  <script type="module">
+    import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.1/build/stlite.js";
+    const code = ["app.py", "checker.py", "demo_rules.py", "drift.py", "eval.py", "outputs.py",
+                  "precedents.py", "register.py", "rules.py", "seed_demo.py"];
+    const files = {};
+    for (const f of code) files[f] = { url: "./" + f };
+    files["data/dev_synthetic.csv"] = { url: "./data/dev_synthetic.csv" };
+    mount({ requirements: ["pandas"], entrypoint: "app.py", files }, document.getElementById("root"));
+  </script>
+</body>
+</html>
