@@ -1,6 +1,6 @@
 # ClaimCheck — a claims register for ASCI-compliant advertising
 
-**Live demo:** [ritifall.github.io/claimcheck](https://ritifall.github.io/claimcheck/) (runs in your browser; first load takes 20–40 seconds) · **Case study:** [PM case study](https://claude.ai/artifact/CwFtU1DF3G2yKGtxHBNKkS)
+**Live demo:** [claimcheck-reet.streamlit.app](https://claimcheck-reet.streamlit.app/) · **Case study:** [PM case study](https://claude.ai/artifact/CwFtU1DF3G2yKGtxHBNKkS) · Backup demo (runs in your browser): [ritifall.github.io/claimcheck](https://ritifall.github.io/claimcheck/)
 
 ClaimCheck helps FMCG brand and legal teams keep their ad and pack claims compliant with the
 ASCI Code (Advertising Standards Council of India). It screens each claim against claim-type rules
