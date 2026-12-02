@@ -65,7 +65,7 @@ interviews are the next steps.
 
 ```
 pip install -r requirements.txt
-streamlit run app.py        # creates the demo data on first run
+streamlit run app.py        # each visitor gets their own copy of the demo data
 python -m pytest -q         # run the tests
 ```
 

@@ -36,3 +36,17 @@ def test_legal_can_approve_from_library():
     at.sidebar.selectbox[0].set_value("legal").run()
     at.sidebar.radio[0].set_value("Claim library").run()
     assert not at.exception
+
+
+def test_each_visitor_gets_a_private_demo(monkeypatch):
+    """On the public demo, one visitor's changes must not show up for the next visitor."""
+    monkeypatch.delenv("CLAIMCHECK_DB", raising=False)
+    a = AppTest.from_file(os.path.join(ROOT, "app.py"), default_timeout=60).run()
+    a.sidebar.radio[0].set_value("Screen new claims").run()
+    a.text_area[0].input("Visitor A test claim").run()
+    a.button[0].click().run()
+    b = AppTest.from_file(os.path.join(ROOT, "app.py"), default_timeout=60).run()
+    b.sidebar.radio[0].set_value("Claim library").run()
+    assert not a.exception and not b.exception
+    texts = " ".join(str(df.value) for df in b.dataframe)
+    assert "Visitor A test claim" not in texts

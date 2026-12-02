@@ -15,7 +15,9 @@ from seed_demo import seed  # noqa: E402
 
 @pytest.fixture
 def con(tmp_path):
-    return seed(str(tmp_path / "t.db"))
+    c = seed(str(tmp_path / "t.db"))
+    yield c
+    c.close()
 
 
 def find(con, text):

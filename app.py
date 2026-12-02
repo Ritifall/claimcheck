@@ -1,10 +1,14 @@
 """
 ClaimCheck v2 — the claims register app.
-Run:  python seed_demo.py   (once, creates demo data)
-      streamlit run app.py
+Run:  streamlit run app.py
+
+By default every visitor gets their own fresh copy of the demo register, so one person's
+changes never show up for the next. Set CLAIMCHECK_DB=claimcheck.db to keep one shared,
+persistent register instead (for example when using it for real).
 """
 import json
 import os
+import tempfile
 
 import pandas as pd
 import streamlit as st
@@ -15,7 +19,7 @@ from drift import check_copy, check_listing
 from outputs import audit_pack, expert_case, influencer_kit
 from precedents import PrecedentIndex, load
 
-DB = os.environ.get("CLAIMCHECK_DB", "claimcheck.db")
+DB = os.environ.get("CLAIMCHECK_DB")  # None = a private demo register per visitor
 DATA = "data/asci_labelled.csv" if os.path.exists("data/asci_labelled.csv") else "data/dev_synthetic.csv"
 CATEGORIES = ["Oral care", "Personal care", "Hair care", "Skin care", "Home care", "Food", "Beverages", "Dairy", "Baby care"]
 FOOD = {"Food", "Beverages", "Dairy"}
@@ -25,15 +29,27 @@ LEVEL = {"critical": "error", "warning": "warning", "info": "info", "ok": "succe
 st.set_page_config(page_title="ClaimCheck", layout="wide")
 
 
+def new_demo_register():
+    from seed_demo import seed
+    fd, path = tempfile.mkstemp(prefix="claimcheck_", suffix=".db")
+    os.close(fd)
+    return seed(path)
+
+
 @st.cache_resource
-def get_con():
-    if not os.path.exists(DB):
+def shared_register(path):
+    if not os.path.exists(path):
         from seed_demo import seed
-        return seed(DB)
-    return R.connect(DB)
+        return seed(path)
+    return R.connect(path)
 
 
-con = get_con()
+if DB:
+    con = shared_register(DB)
+else:
+    if "con" not in st.session_state:
+        st.session_state.con = new_demo_register()
+    con = st.session_state.con
 index = PrecedentIndex(load(DATA))
 
 with st.sidebar:
@@ -45,6 +61,11 @@ with st.sidebar:
     role = st.selectbox("I am", ["brand", "legal"], format_func=lambda r: "Brand manager" if r == "brand" else "Legal / regulatory")
     me = st.text_input("Name", "Priya" if role == "brand" else "Rahul")
     st.caption("Demo roles, not real logins. Pre-screening aid, not legal advice or ASCI pre-clearance.")
+    if not DB:
+        st.caption("This is your own copy of a fictional demo brand. Changes you make are seen only by you.")
+        if st.button("Reset demo data"):
+            st.session_state.con = new_demo_register()
+            st.rerun()
 
 
 def md(text):
